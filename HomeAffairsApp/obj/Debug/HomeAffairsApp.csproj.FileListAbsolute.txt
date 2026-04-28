@@ -1,0 +1,10 @@
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\bin\Debug\HomeAffairsApp.exe.config
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\bin\Debug\HomeAffairsApp.exe
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\bin\Debug\HomeAffairsApp.pdb
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\obj\Debug\HomeAffairsApp.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\obj\Debug\HomeAffairsApp.Form1.resources
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\obj\Debug\HomeAffairsApp.Properties.Resources.resources
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\obj\Debug\HomeAffairsApp.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\obj\Debug\HomeAffairsApp.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\obj\Debug\HomeAffairsApp.exe
+C:\Users\hp\source\repos\HomeAffairsApp\HomeAffairsApp\obj\Debug\HomeAffairsApp.pdb
